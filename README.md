@@ -3,7 +3,6 @@
 ---
 
 ## About Me
-- 高校2年
 - 領域: **HCI,AI,XR,Security**
 
 ---
